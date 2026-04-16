@@ -1,0 +1,13 @@
+{
+    "code-runner.showRunIconInEditorTitleMenu": false,
+    "code-runner.showStopIconInEditorTitleMenu": false,
+    "code-runner.executorMapByFileExtension": {
+        ".cpp": "echo Use Terminal -> Run Build Task or Run and Debug"
+    },
+    "cmake.sourceDirectory": "${workspaceFolder}",
+    "cmake.buildDirectory": "${workspaceFolder}/build",
+    "cmake.configureOnOpen": false,
+    "files.exclude": {
+        "**/build": true
+    }
+}

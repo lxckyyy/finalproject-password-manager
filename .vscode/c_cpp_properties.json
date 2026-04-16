@@ -1,0 +1,25 @@
+{
+    "configurations": [
+        {
+            "name": "Mac",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "/usr/local/include/wx-3.2",
+                "/opt/homebrew/include/wx-3.2",
+                "/opt/homebrew/lib/wx/include/osx_cocoa-unicode-3.2"
+            ],
+            "defines": [
+                "__WXOSX_COCOA__",
+                "wxDEBUG_LEVEL=0"
+            ],
+            "macFrameworkPath": [
+                "/System/Library/Frameworks",
+                "/Library/Frameworks"
+            ],
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "intelliSenseMode": "macos-clang-arm64"
+        }
+    ],
+    "version": 4
+}
